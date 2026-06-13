@@ -1,0 +1,6 @@
+name: claude-code
+version: 0.1.0
+description: 在 tmux 会话里无人值守驱动 claude code 执行开发任务并取回结果，可随时 tmux attach 旁观/接管
+author: clark
+provides_tools:
+  - claude_code
